@@ -1,2 +1,18 @@
 @import "tailwindcss";
 @import "@heroui/styles"; 
+
+ 
+@theme {
+  --color-brand: #f48721;
+  --color-cream: #fbf9f5;
+}
+
+/* "dark" class diye theme control */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root { color-scheme: light; }
+:root.dark { color-scheme: dark; }
+
+body {
+  @apply bg-cream text-zinc-800 dark:bg-zinc-950 dark:text-white;
+}
